@@ -100,14 +100,16 @@ Self studio app that can be used directly in the browser. Can also be deployed a
   - Coordinate joint projects and initiatives with partnering organizations.
 
 == Skills
-- *Languages*: HTML, CSS, JavaScript, TypeScript, PHP, Java, Python, Dart
-- *Frameworks*: Laravel, React, Tailwind CSS, Flutter, Astro, Hono, Tanstack Start, Drizzle ORM
-- *Data & Testing*: MySQL, TimescaleDB, SQLite, Vitest, Postman
-- *DevOps & Tools*: Git, GitHub Actions, Docker, Dokploy, Cloudflare (Workers, D1, R2, Tunnel), Vite, Typst
-- *Interests*: Automotive, Minecraft
+- *Languages*: TypeScript, JavaScript, PHP, Java, Python, Dart, HTML/CSS
+- *Frameworks & Libraries*: Laravel, Hono, TanStack Start, React, Astro, Flutter, Tailwind CSS
+- *DevOps & Infrastructure*: Docker, Dokploy, GitHub Actions, Git, Cloudflare (Workers, D1, R2, Tunnel), Vite
+- *Data & Testing*: MySQL, TimescaleDB, SQLite, Drizzle ORM, Vitest, Postman
+- *Documentation & Tools*: Typst
+- *Soft Skills*: Critical Thinking, Problem Solving, Open-mindedness
 
 == Languages
 - *Indonesian* : Native
-- *English* : 
-  - 90 mintues EF SET C1 - https://cert.efset.org/en/GUr8wx
-  - TOIEC 975/990
+- *English* : Full Professional Proficiency - C1 (EF SET 90-minute: cert.efset.org/en/GUr8wx) | TOIEC 975/990
+
+== Interests
+- Automotive, Minecraft
