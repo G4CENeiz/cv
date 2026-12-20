@@ -15,7 +15,7 @@
   email: email,
   github: github,
   linkedin: linkedin,
-  phone: phone,
+  phone: link("https://wa.me/+6282336750134", phone),
   personal-site: personal-site,
   paper: "a4",
 )
