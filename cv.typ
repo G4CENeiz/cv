@@ -50,24 +50,6 @@
 == Projects
 
 #project(
-  name: "Portfolio Website",
-  url: "byhaqi.my.id",
-  dates: dates-helper(start-date: "Apr 2026", end-date: "Present"),
-)\
-Designed to look like a CV. Delvelop with simple structure in mind to build CV looking design. Made to learn Astro, Widen frontend knowledge, and to fulfill the need of a portfolio Website.
-
-#let porto-stack = (
-  [Astro],
-  [Cloudflare Workers],
-)
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  column-gutter: 1em,
-  row-gutter: 0.35em,
-  ..porto-stack.map(item => list(item)),
-)
-
-#project(
   name: "Picsme",
   url: "picsme.byhaqi.my.id",
   dates: dates-helper(start-date: "Sep 2026", end-date: "Present"),
