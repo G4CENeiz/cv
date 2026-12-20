@@ -20,6 +20,16 @@
   paper: "a4",
 )
 
+== Education
+#edu(
+  institution: "Politeknik Negeri Malang",
+  location: "Malang City, East Java",
+  dates: dates-helper(start-date: "Aug 2022", end-date: "2026"),
+  degree: "Bachelor's of Applied Science, Informatics Engineering - Sarjana Terapan Teknik Informatika",
+)
+- Cumulative GPA: 3.64\/4.0
+- Member of Workshop Riset Informatika
+
 == Experience
 #work(
   company: "Social Economy Accelerator Lab",
@@ -73,17 +83,6 @@ Self studio app that can be used directly in the browser. Can also be deployed a
   row-gutter: 0.35em,
   ..picsme-stack.map(item => list(item)),
 )
-
-== Education
-
-#edu(
-  institution: "Politeknik Negeri Malang",
-  location: "Malang City, East Java",
-  dates: dates-helper(start-date: "Aug 2022", end-date: "2026"),
-  degree: "Bachelor's of Applied Science, Informatics Engineering - Sarjana Terapan Teknik Informatika",
-)
-- Cumulative GPA: 3.64\/4.0
-- Member of Workshop Riset Informatika
 
 == Extracurricular Activities
 
