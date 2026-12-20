@@ -20,6 +20,9 @@
   paper: "a4",
 )
 
+== Summary
+Backend-focused IT graduate (Politeknik Negeri Malang, 2026) moving into DevOps. Builds in TypeScript, Java, and PHP, and handles full delivery from API refactoring to deployment on Cloudflare, including a self-studio app shipped from scratch. Former web development mentor at Workshop Riset Informatika. Focused on CI/CD pipelines, infrastructure, and learning Go, Rust, and Effect-TS.
+
 == Education
 #edu(
   institution: "Politeknik Negeri Malang",
