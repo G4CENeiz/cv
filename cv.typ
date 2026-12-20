@@ -32,20 +32,20 @@
 - Developed backend features for fleet tracking and monitoring workflows
 - Managed production deployments
 - Collaborated with web frontend and mobile developers on API integration
-#let seal-stack = (
-  [Laravel],
-  [MySQL],
-  [Traccar],
-  [TimescaleDB],
-  [Docker],
-  [Postman],
-)
-#grid(
-  columns: (1fr, 1fr, 1fr),
-  column-gutter: 1em,
-  row-gutter: 0.35em,
-  ..seal-stack.map(item => list(item)),
-)
+// #let seal-stack = (
+//   [Laravel],
+//   [MySQL],
+//   [Traccar],
+//   [TimescaleDB],
+//   [Docker],
+//   [Postman],
+// )
+// #grid(
+//   columns: (1fr, 1fr, 1fr),
+//   column-gutter: 1em,
+//   row-gutter: 0.35em,
+//   ..seal-stack.map(item => list(item)),
+// )
 
 == Projects
 
