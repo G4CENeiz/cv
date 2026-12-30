@@ -27,7 +27,7 @@ Backend-focused IT graduate (Politeknik Negeri Malang, 2026) moving into DevOps.
 #edu(
   institution: "Politeknik Negeri Malang",
   location: "Malang City, East Java",
-  dates: dates-helper(start-date: "Aug 2022", end-date: "2026"),
+  dates: dates-helper(start-date: "Aug 2022", end-date: "Aug 2026"),
   degree: "Bachelor's of Applied Science, Informatics Engineering - Sarjana Terapan Teknik Informatika",
 )
 - Cumulative GPA: 3.64\/4.0
