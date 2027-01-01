@@ -109,7 +109,7 @@ Self studio app that can be used directly in the browser. Can also be deployed a
 
 == Languages
 - *Indonesian* : Native
-- *English* : Full Professional Proficiency - C1 (EF SET 90-minute: cert.efset.org/en/GUr8wx) | TOIEC 975/990
+- *English* : Full Professional Proficiency - C1 (#link("https://cert.efset.org/en/GUr8wx", "EF SET 90-minute")) | TOIEC 975/990
 
 == Interests
 - Automotive, Minecraft
